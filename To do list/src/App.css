@@ -1,0 +1,29 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.input-container {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+input {
+  padding: 5px;
+  width: 200px;
+}
+
+.add-btn {
+  padding: 6px 10px;
+  margin-left: 5px;
+}
+.todo-list {
+  width: 250px;
+  margin: 0 auto;
+  padding: 0;
+
+}
